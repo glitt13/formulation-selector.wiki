@@ -1,3 +1,6 @@
+# attribute grabber dependencies
+
+## hydrofabric
 If creating a conda environment, the following steps appropriately configure the environment for the hydrofabric
 
 ```
@@ -13,3 +16,5 @@ remotes::install_github("mikejohnson51/AOI")
 remotes::install_github("mikejohnson51/climateR”)
 remotes::install_github("NOAA-OWP/hydrofabric")
 ```
+
+Note that the arrow package needs `arrow::arrow_with_s3() == TRUE`. If `FALSE`, and not installing from conda-forge, consider downloading arrow via [apache's r-universe](https://apache.r-universe.dev/arrow).
