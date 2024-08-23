@@ -1,6 +1,8 @@
-# attribute grabber 
 ## hydrofabric
-If creating a conda environment, the following steps appropriately configure the environment for the hydrofabric
+
+Core to the attribute grabber is the [NOAA-OWP/hydrofabric](https://github.com/NOAA-OWP/hydrofabric).
+
+If creating a conda environment, the following steps appropriately configure the environment for the hydrofabric:
 
 ```
 conda install rust
