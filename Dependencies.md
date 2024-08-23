@@ -1,5 +1,4 @@
-# attribute grabber dependencies
-
+# attribute grabber 
 ## hydrofabric
 If creating a conda environment, the following steps appropriately configure the environment for the hydrofabric
 
